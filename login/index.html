@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in - Google Accounts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+
+    <!-- Card -->
+    <div class="card">
+
+      <!-- Step 1: Email -->
+      <div class="step" id="step-email">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+             alt="Google" class="google-logo" />
+        <h1>Sign in</h1>
+        <p class="subtitle">Use your Google Account</p>
+
+        <div class="input-group">
+          <input type="email" id="emailInput" placeholder=" " required />
+          <label for="emailInput">Email or phone</label>
+        </div>
+
+        <a href="#" class="forgot-link">Forgot email?</a>
+
+        <p class="guest-notice">
+          Not your computer? Use a Private Window to sign in.
+          <a href="#">Learn more</a>
+        </p>
+
+        <div id="emailError" class="error-msg"></div>
+
+        <div class="btn-row">
+          <a href="#" class="btn-text">Create account</a>
+          <button class="btn-next" id="btnNext">Next</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Password -->
+      <div class="step hidden" id="step-password">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+             alt="Google" class="google-logo" />
+
+        <div class="account-chip">
+          <span class="avatar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#5f6368">
+              <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+            </svg>
+          </span>
+          <span id="emailChip" class="chip-email"></span>
+          <span class="chip-arrow">&#9660;</span>
+        </div>
+
+        <h1>Welcome</h1>
+
+        <div class="input-group">
+          <input type="password" id="passwordInput" placeholder=" " required />
+          <label for="passwordInput">Enter your password</label>
+          <button type="button" class="toggle-pw" id="togglePw">Show</button>
+        </div>
+
+        <a href="#" class="forgot-link">Forgot password?</a>
+
+        <div id="passwordError" class="error-msg"></div>
+
+        <div class="btn-row">
+          <button class="btn-text-back" id="btnBack">Back</button>
+          <button class="btn-next" id="btnSignIn">Next</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-left">
+        <select>
+          <option>ภาษาไทย</option>
+          <option>English</option>
+        </select>
+      </div>
+      <div class="footer-right">
+        <a href="#">Help</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

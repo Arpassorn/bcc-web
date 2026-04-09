@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Google Sans', Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #202124;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Wrapper ===== */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ===== Card ===== */
+.card {
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  padding: 48px 40px 36px;
+  width: 100%;
+  max-width: 450px;
+}
+
+/* ===== Google Logo ===== */
+.google-logo {
+  display: block;
+  width: 75px;
+  margin: 0 auto 24px;
+}
+
+/* ===== Headings ===== */
+h1 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #202124;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #202124;
+  margin-bottom: 28px;
+}
+
+/* ===== Account chip (step 2) ===== */
+.account-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 24px;
+  padding: 6px 14px 6px 10px;
+  width: fit-content;
+  margin: 0 auto 16px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #202124;
+}
+
+.avatar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e8eaed;
+}
+
+.chip-arrow {
+  font-size: 0.6rem;
+  color: #5f6368;
+  margin-left: 2px;
+}
+
+/* ===== Floating label input ===== */
+.input-group {
+  position: relative;
+  margin: 20px 0 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px 52px 13px 16px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #202124;
+  outline: none;
+  background: transparent;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #1a73e8;
+  border-width: 2px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #5f6368;
+  pointer-events: none;
+  transition: all 0.15s ease;
+  background: #fff;
+  padding: 0 4px;
+}
+
+/* Float label when input has content or is focused */
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+  top: 0;
+  font-size: 0.75rem;
+  color: #1a73e8;
+}
+
+/* Show password toggle */
+.toggle-pw {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #1a73e8;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* ===== Links ===== */
+.forgot-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.guest-notice {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #202124;
+  line-height: 1.5;
+}
+
+.guest-notice a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.guest-notice a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Error ===== */
+.error-msg {
+  color: #d93025;
+  font-size: 0.8rem;
+  margin-top: 8px;
+  min-height: 18px;
+}
+
+/* ===== Button row ===== */
+.btn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.btn-text,
+.btn-text-back {
+  background: none;
+  border: none;
+  color: #1a73e8;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 8px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.btn-text:hover,
+.btn-text-back:hover {
+  background: #e8f0fe;
+}
+
+.btn-next {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.btn-next:hover {
+  background: #1765cc;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* ===== Hidden ===== */
+.hidden {
+  display: none;
+}
+
+/* ===== Footer ===== */
+footer {
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 8px 0;
+  font-size: 0.8rem;
+  color: #5f6368;
+}
+
+footer select {
+  border: none;
+  background: none;
+  color: #5f6368;
+  font-size: 0.8rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.footer-right {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-right a {
+  color: #5f6368;
+  text-decoration: none;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .card {
+    border: none;
+    padding: 32px 24px 28px;
+  }
+}
